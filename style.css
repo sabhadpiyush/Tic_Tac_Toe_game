@@ -1,0 +1,61 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: #548687;
+  text-align: center;
+}
+.container {
+  height: 70vh;
+}
+.game-board {
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0 auto;
+}
+.box {
+  height: 18vmin;
+  width: 18vmin;
+  border-radius: 1rem;
+  background-color: #f2f2f2;
+  justify-content: center;
+  align-items: center;
+  font-size: 5rem;
+  cursor: pointer;
+  color: #b0413e;
+}
+
+#reset-btn {
+  margin-top: 2rem;
+  padding: 1rem;
+  font-size: 1.5rem;
+  background-color: #b0413e;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+#new-game {
+  padding: 1rem;
+  font-size: 1.5rem;
+  background-color: #b0413e;
+  color: #fff;
+  border: none;
+  border-radius: 1rem;
+}
+#msg {
+  color: #ffffc7;
+  font-size: 5vmin;
+}
+.msg-container {
+  height: 20vh;
+}
+.hide {
+  display: none;
+}
